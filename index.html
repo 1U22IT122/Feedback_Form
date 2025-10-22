@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+
+<div class="container">
+    <h2>Website Feedback Form</h2>
+
+    <form id="feedbackForm">
+        <label>Enter Your Full Name <span class="required">*</span></label>
+        <input type="text" id="name" required>
+
+        <label>Your Email Address <span class="required">*</span></label>
+        <input type="email" id="email" required>
+
+        <label>Is this the first time you have visited the website? <span class="required">*</span></label>
+        <div class="radio-group">
+            <label><input type="radio" name="visit" value="Yes" required> Yes</label>
+            <label><input type="radio" name="visit" value="No" required> No</label>
+        </div>
+
+        <label>What is the PRIMARY reason you came to the site?</label>
+        <textarea id="reason" placeholder="Type your reason here..."></textarea>
+
+        <label>Did you find what you needed? <span class="required">*</span></label>
+        <div class="radio-group">
+            <label><input type="radio" name="found" value="Yes" required> Yes</label>
+            <label><input type="radio" name="found" value="No" required> No</label>
+        </div>
+
+        <button type="submit">Submit Feedback</button>
+    </form>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
